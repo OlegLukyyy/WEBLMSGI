@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barbería Elite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <div class="header-content">
+        <h1>Barbería Elite</h1>
+        <nav class="main-nav">
+          <a href="#cortes">Cortes</a>
+          <a href="#equipo">Equipo</a>
+          <a href="#galeria">Galería</a>
+          <a href="#reserva">Reservar</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <button class="open-menu" id="toggleBtn" aria-label="Abrir menú lateral">
+      ☰
+    </button>
+
+    <nav id="sideMenu" class="side-menu">
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#comidas">Comidas</a></li>
+        <li><a href="#consejos">Consejos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero" id="inicio-hero">
+        <div class="hero-content">
+          <div>
+            <h2>Bienvenido a Barbería Elite</h2>
+            <p>Más de 20 años cortando estilos, creando confianza.</p>
+            <a href="#reserva" class="btn">Reservar Cita</a>
+          </div>
+          <img src="/img/barbero1.jpg" alt="Barbería" />
+        </div>
+      </section>
+
+      <section class="cortes" id="cortes">
+        <div class="container">
+          <h2>Nuestros Cortes</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Corte</th>
+                <th>Descripción</th>
+                <th>Duración</th>
+                <th>Precio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Clásico</td>
+                <td>Corte tradicional</td>
+                <td>30 min</td>
+                <td>$25</td>
+              </tr>
+              <tr>
+                <td>Fade Moderno</td>
+                <td>Degradado personalizado</td>
+                <td>40 min</td>
+                <td>$35</td>
+              </tr>
+              <tr>
+                <td>Peinado Completo</td>
+                <td>Corte + barba + peinado</td>
+                <td>50 min</td>
+                <td>$45</td>
+              </tr>
+              <tr>
+                <td>Pack Completo</td>
+                <td>Corte + barba + cejas + masaje</td>
+                <td>90 min</td>
+                <td>$70</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="equipo" id="equipo">
+        <div class="container">
+          <h2>Nuestro Equipo</h2>
+          <div class="equipo-grid">
+            <div class="card">
+              <img src="/img/barbero1.jpg" alt="Juan" />
+              <h3>Juan García</h3>
+              <p class="role">Barbero Principal</p>
+              <p>20 años de experiencia</p>
+            </div>
+            <div class="card">
+              <img src="/img/barbero1.jpg" alt="Carlos" />
+              <h3>Carlos López</h3>
+              <p class="role">Especialista Fade</p>
+              <p>Experto en degradados</p>
+            </div>
+            <div class="card">
+              <img src="/img/barbero1.jpg" alt="Miguel" />
+              <h3>Miguel Rodríguez</h3>
+              <p class="role">Estilista Senior</p>
+              <p>Especialista en barbas</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="galeria" id="galeria">
+        <div class="container">
+          <h2>Galería</h2>
+          <div class="gallery-grid">
+            <img src="/img/barbero1.jpg" alt="Corte 1" />
+            <img src="/img/barbero1.jpg" alt="Corte 2" />
+            <img src="/img/barbero1.jpg" alt="Corte 3" />
+            <img src="/img/barbero1.jpg" alt="Corte 4" />
+            <img src="/img/barbero1.jpg" alt="Corte 5" />
+            <img src="/img/barbero1.jpg" alt="Corte 6" />
+          </div>
+        </div>
+      </section>
+
+      <section class="reserva" id="reserva">
+        <div class="container">
+          <h2>Reservar Cita</h2>
+          <form class="form">
+            <input type="text" placeholder="Nombre" required />
+            <input type="email" placeholder="Email" required />
+            <input type="tel" placeholder="Teléfono" required />
+            <select required>
+              <option value="">Selecciona servicio</option>
+              <option value="corte">Corte Clásico</option>
+              <option value="fade">Fade Moderno</option>
+              <option value="completo">Peinado Completo</option>
+              <option value="pack">Pack Completo</option>
+            </select>
+            <input type="date" required />
+            <button type="submit" class="btn">Reservar</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contacto" id="contacto">
+        <div class="container">
+          <h2>Contacto</h2>
+          <div class="contacto-grid">
+            <div>
+              <h3>Ubicación</h3>
+              <p>Calle Principal 123</p>
+            </div>
+            <div>
+              <h3>Teléfono</h3>
+              <p><a href="tel:+5551234567">+34 6666666666</a></p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p>
+                <a href="mailto:info@barberiaelite.com"
+                  >info@barberiaelite.com</a
+                >
+              </p>
+            </div>
+            <div>
+              <h3>Horarios</h3>
+              <p>Lun-Vie: 9:00-19:00<br />Sábado: 9:00-18:00</p>
+            </div>
+          </div>
+          <div class="referencias">
+            <p>
+              <a href="https://www.barbersguild.com" target="_blank"
+                >Barbers Guild ↗</a
+              >
+            </p>
+            <p>
+              <a href="https://www.menshairstyle.com" target="_blank"
+                >Men's Hairstyle ↗</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2024 Barbería Elite</p>
+      <a href="#inicio">↑ Inicio</a>
+    </footer>
+
+    <script>
+      const sideMenu = document.getElementById("sideMenu");
+      const toggleBtn = document.querySelector(".open-menu");
+
+      toggleBtn.addEventListener("click", () => {
+        sideMenu.classList.toggle("active");
+        toggleBtn.classList.toggle("active");
+
+        toggleBtn.textContent = sideMenu.classList.contains("active")
+          ? "✖"
+          : "☰";
+      });
+    </script>
+  </body>
+</html>
